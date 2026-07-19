@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.profile-photo{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid black;
+}
+body{
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #1f2937;
+    color: white;
+}
+header{
+    background-color: #333;
+    color: #fff;
+    padding: 1rem;
+    text-align: center;
+}
+header nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+header nav ul li {
+    margin: 0 15px;
+}
+header nav li a{
+    color:#fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+h1{
+    margin-bottom: 10px;
+
+}
+section{
+    padding: 2rem;
+    text-align: center;
+}
+.about,.projects{
+    background-color: #fff;
+    margin: 2rem 0;
+}
+.home{
+    background-color: #3498db;
+    color: #fff;
+
+}
+.home p{
+    font-size: 1.5rem;
+    margin-top: 1rem;
+}
+.projects ,project{
+    margin: 1rem 0;
+
+}
+footer{
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+    margin-top: 2rem;
+
+}
+.btn {
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.projects{
+    margin: 20px;
+}
+.project-box{
+    padding: 150px;
+    margin: 10px 0;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+ #skills ul{
+    display: inline-block;
+    text-align: left;
+}
+#certificates {
+    text-align: center;
+    margin: 20px;
+}
+
+.certificate-box {
+    border: 1px solid black;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+
+
+
+
